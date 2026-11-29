@@ -1,0 +1,179 @@
+{
+  "recursive": {
+    "total_chunks": 277,
+    "recall_at_5": {
+      "mean": 0.7,
+      "ci_low": 0.5333,
+      "ci_high": 0.8667
+    },
+    "coverage": 0.8333,
+    "mean_tokens": 308.0,
+    "p95_tokens": 384.0,
+    "missed_queries": [
+      {
+        "id": "pdpa_10",
+        "source_pdf": "PDPA_Guideline_v_1.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "bot_07",
+        "source_pdf": "25690106.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "bot_08",
+        "source_pdf": "25690106.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "rmf_04",
+        "source_pdf": "Factsheet_th_KTSRI-RMF.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "rmf_05",
+        "source_pdf": "Factsheet_th_KTSRI-RMF.pdf",
+        "has_cov": true
+      },
+      {
+        "id": "set_03",
+        "source_pdf": "คู่มือการจัดทำและนำส่งแบบ 56-1 One Report บนระบบ SETLink.pdf",
+        "has_cov": true
+      },
+      {
+        "id": "set_04",
+        "source_pdf": "คู่มือการจัดทำและนำส่งแบบ 56-1 One Report บนระบบ SETLink.pdf",
+        "has_cov": true
+      },
+      {
+        "id": "ratcha_01",
+        "source_pdf": "139805.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "ratcha_02",
+        "source_pdf": "139805.pdf",
+        "has_cov": true
+      }
+    ]
+  },
+  "pythainlp": {
+    "total_chunks": 246,
+    "recall_at_5": {
+      "mean": 0.6333,
+      "ci_low": 0.4667,
+      "ci_high": 0.8
+    },
+    "coverage": 0.8333,
+    "mean_tokens": 349.0,
+    "p95_tokens": 382.0,
+    "missed_queries": [
+      {
+        "id": "pdpa_07",
+        "source_pdf": "PDPA_Guideline_v_1.pdf",
+        "has_cov": true
+      },
+      {
+        "id": "pdpa_10",
+        "source_pdf": "PDPA_Guideline_v_1.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "bot_07",
+        "source_pdf": "25690106.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "bot_08",
+        "source_pdf": "25690106.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "rmf_01",
+        "source_pdf": "Factsheet_th_KTSRI-RMF.pdf",
+        "has_cov": true
+      },
+      {
+        "id": "rmf_04",
+        "source_pdf": "Factsheet_th_KTSRI-RMF.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "rmf_05",
+        "source_pdf": "Factsheet_th_KTSRI-RMF.pdf",
+        "has_cov": true
+      },
+      {
+        "id": "set_03",
+        "source_pdf": "คู่มือการจัดทำและนำส่งแบบ 56-1 One Report บนระบบ SETLink.pdf",
+        "has_cov": true
+      },
+      {
+        "id": "set_04",
+        "source_pdf": "คู่มือการจัดทำและนำส่งแบบ 56-1 One Report บนระบบ SETLink.pdf",
+        "has_cov": true
+      },
+      {
+        "id": "ratcha_01",
+        "source_pdf": "139805.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "ratcha_02",
+        "source_pdf": "139805.pdf",
+        "has_cov": true
+      }
+    ]
+  },
+  "duckerchunk": {
+    "total_chunks": 908,
+    "recall_at_5": {
+      "mean": 0.8667,
+      "ci_low": 0.7333,
+      "ci_high": 0.9667
+    },
+    "coverage": 0.9,
+    "mean_tokens": 116.4,
+    "p95_tokens": 336.6,
+    "missed_queries": [
+      {
+        "id": "pdpa_10",
+        "source_pdf": "PDPA_Guideline_v_1.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "bot_07",
+        "source_pdf": "25690106.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "bot_08",
+        "source_pdf": "25690106.pdf",
+        "has_cov": false
+      },
+      {
+        "id": "set_01",
+        "source_pdf": "คู่มือการจัดทำและนำส่งแบบ 56-1 One Report บนระบบ SETLink.pdf",
+        "has_cov": true
+      }
+    ],
+    "page_citation_accuracy_overall": 0.8333,
+    "page_citation_accuracy_on_retrieved": 0.9615
+  },
+  "comparisons": {
+    "ducker_vs_recursive": {
+      "mean_a": 0.8667,
+      "mean_b": 0.7,
+      "delta": 0.1667,
+      "ci_low": 0.0,
+      "ci_high": 0.3333
+    },
+    "ducker_vs_pythainlp": {
+      "mean_a": 0.8667,
+      "mean_b": 0.6333,
+      "delta": 0.2333,
+      "ci_low": 0.0667,
+      "ci_high": 0.4
+    }
+  }
+}
