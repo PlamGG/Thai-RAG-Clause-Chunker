@@ -1,0 +1,16 @@
+# Python / Virtualenv / Build
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.hypothesis/
+
+# Private / Internal Benchmark PDFs (must NOT be published without 100% de-identification)
+data/business_pdfs/
+*.pdf
+
+# Local chart generation script (keep generated assets/*.png for README)
+scripts/plot_benchmarks.py
