@@ -14,3 +14,7 @@ data/business_pdfs/
 
 # Local chart generation script (keep generated assets/*.png for README)
 scripts/plot_benchmarks.py
+
+# Internal planning & experiment logs (keep locally, untrack from Git)
+PRD.md
+PIPELINE.md

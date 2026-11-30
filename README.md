@@ -163,7 +163,7 @@ page_docs = splitter.split_pages(pages_list, metadata={"source": "contract.pdf"}
 | `thai-tnhc2-books` (20 books) | Clean / Noisy | 3,938 / 3,795 | `100%` | `100%` | `100%` / `99.87%` | `329.6 / 384.0` \| `342.8 / 384.0` |
 | `thai-it-books` (7 books) | Clean / Noisy | 720 / 761 | `100%` | `100%` | `100%` / `100%` | `252.1 / 384.0` \| `239.0 / 384.0` |
 
-*(จากการทำ 50-Case Error Analysis บนชุด Noisy พบว่า `Boundary Error` มีสัดส่วน `22%` ต่ำกว่าเกณฑ์ `40%` จึงปล่อยรุ่น Rule-Only เป็น `v1.0` ตามเกณฑ์ใน [PRD.md](PRD.md) — ผ่าน Gate G1 ครบทั้งชุดข้อมูลสาธารณะ, ชุดสังเคราะห์, และ Business Impact Set PDF จริง 5 ฉบับ)*
+*(จากการทำ 50-Case Error Analysis บนชุด Noisy พบว่า `Boundary Error` มีสัดส่วน `22%` ต่ำกว่าเกณฑ์ `40%` จึงปล่อยรุ่น Rule-Only เป็น `v1.0` ตามเกณฑ์ Gate G1 — ผ่านครบทั้งชุดข้อมูลสาธารณะ, ชุดสังเคราะห์, และ Business Impact Set PDF จริง 5 ฉบับ)*
 
 ![Stage 3 Error Analysis & v0.2 Neural Gate Decision](assets/error_analysis_50_cases.png)
 
